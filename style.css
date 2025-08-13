@@ -257,7 +257,7 @@ section h2 i {
 }
 
 .social-btn.snapchat {
-    background: linear-gradient(45deg, #dbf533, #c5cc00);
+    background: linear-gradient(45deg, #eade38, #eade38);
 }
 
 .social-btn.vsco {
@@ -419,4 +419,5 @@ section {
 .hobby-item i,
 .info-card i {
     animation: glow 2s ease-in-out infinite;
+
 }
